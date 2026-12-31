@@ -16,7 +16,7 @@ http://127.0.0.1:5173
 http://localhost:8080
 ```
 
-后端地址：[recruit-vue](https://github.com/slq150246/recruit-springboot)
+后端地址：[recruit-springboot3](https://github.com/slq150246/recruit-springboot)
 
 ---
 
